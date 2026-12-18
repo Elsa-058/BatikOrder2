@@ -1,0 +1,42 @@
+[
+  {
+    "id": "BTK-001",
+    "jenis": "Batik tulis",
+    "motif": "Parang",
+    "bahan": "Katun primisima",
+    "harga": 350000,
+    "foto": "parang"
+  },
+  {
+    "id": "BTK-002",
+    "jenis": "Batik cap",
+    "motif": "Kawung",
+    "bahan": "Katun prima",
+    "harga": 185000,
+    "foto": "kawung"
+  },
+  {
+    "id": "BTK-003",
+    "jenis": "Batik kombinasi",
+    "motif": "Mega mendung",
+    "bahan": "Sutra",
+    "harga": 520000,
+    "foto": "mega_mendung"
+  },
+  {
+    "id": "BTK-004",
+    "jenis": "Batik tulis",
+    "motif": "Sidomukti",
+    "bahan": "Sutra",
+    "harga": 650000,
+    "foto": "sidomukti"
+  },
+  {
+    "id": "BTK-005",
+    "jenis": "Batik cap",
+    "motif": "Truntum",
+    "bahan": "Sutra",
+    "harga": 175000,
+    "foto": "truntum"
+  }
+]
